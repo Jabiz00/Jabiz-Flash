@@ -7,5 +7,6 @@
   "risk_per_trade": 0.01,
   "max_positions": 10,
   "strategy_version": "hybrid-sniper-live-providers-v1",
-  "status": "running"
+  "status": "completed",
+  "completed_at_utc": "2026-12-05T07:45:43+00:00"
 }
