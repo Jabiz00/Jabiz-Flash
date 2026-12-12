@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-11T15:06:37+00:00",
+  "generated_at_utc": "2026-12-12T14:48:30+00:00",
   "validation_started_at_utc": "2026-11-20T18:22:16+00:00",
-  "elapsed_days": 20.864,
+  "elapsed_days": 21.852,
   "days_remaining": 0,
   "status": "completed",
   "mode": "PAPER ONLY",
   "daily_period": {
-    "from_utc": "2026-12-10T15:06:37+00:00",
-    "to_utc": "2026-12-11T15:06:37+00:00"
+    "from_utc": "2026-12-11T14:48:30+00:00",
+    "to_utc": "2026-12-12T14:48:30+00:00"
   },
   "daily": {
     "closed_trades": 0,
@@ -21,31 +21,31 @@
     "average_holding_seconds": 0,
     "exit_reasons": {},
     "scan_metrics": {
-      "discovered": 160,
-      "valid_price": 160,
-      "invalid_price": 0,
+      "discovered": 80,
+      "valid_price": 79,
+      "invalid_price": 1,
       "managed_positions": 0,
       "qualified_entries": 0,
-      "rejected_liquidity": 75,
-      "rejected_volume": 60,
-      "rejected_flow": 7,
+      "rejected_liquidity": 36,
+      "rejected_volume": 32,
+      "rejected_flow": 3,
       "rejected_pair_age": 0,
       "waiting_for_price_history": 0,
       "rejected_momentum": 0,
       "blocked_position_limit": 0,
-      "rejected_safety": 1,
+      "rejected_safety": 0,
       "rejected_score": 0,
       "rejected_execution": 0,
       "rejected_setup": 0,
-      "rejected_transactions": 17,
+      "rejected_transactions": 8,
       "ranked_candidates": 0,
-      "provider_shortlist": 1,
+      "provider_shortlist": 0,
       "provider_candidates_deferred": 0,
-      "provider_assessments_attempted": 1,
-      "provider_assessments_passed": 1,
+      "provider_assessments_attempted": 0,
+      "provider_assessments_passed": 0,
       "provider_assessments_failed": 0
     },
-    "completed_paper_sessions": 2
+    "completed_paper_sessions": 1
   },
   "cumulative": {
     "closed_trades": 0,
@@ -59,14 +59,14 @@
     "average_holding_seconds": 0,
     "exit_reasons": {},
     "scan_metrics": {
-      "discovered": 4640,
-      "valid_price": 4606,
-      "invalid_price": 34,
+      "discovered": 4720,
+      "valid_price": 4685,
+      "invalid_price": 35,
       "managed_positions": 0,
       "qualified_entries": 0,
-      "rejected_liquidity": 1992,
-      "rejected_volume": 1827,
-      "rejected_flow": 200,
+      "rejected_liquidity": 2028,
+      "rejected_volume": 1859,
+      "rejected_flow": 203,
       "rejected_pair_age": 1,
       "waiting_for_price_history": 0,
       "rejected_momentum": 0,
@@ -75,7 +75,7 @@
       "rejected_score": 0,
       "rejected_execution": 0,
       "rejected_setup": 0,
-      "rejected_transactions": 418,
+      "rejected_transactions": 426,
       "ranked_candidates": 0,
       "provider_shortlist": 167,
       "provider_candidates_deferred": 1,
@@ -83,14 +83,14 @@
       "provider_assessments_passed": 103,
       "provider_assessments_failed": 64
     },
-    "completed_paper_sessions": 58
+    "completed_paper_sessions": 59
   },
   "run_monitor": {
-    "scheduled_runs_observed": 2,
-    "successful_runs": 2,
+    "scheduled_runs_observed": 1,
+    "successful_runs": 1,
     "failed_or_cancelled_runs": 0,
     "expected_5_minute_slots": 288,
-    "unobserved_slots_estimate": 286,
+    "unobserved_slots_estimate": 287,
     "note": "Estimate only; GitHub can delay or skip scheduled events."
   },
   "limitations": [
