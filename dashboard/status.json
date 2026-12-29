@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798491279.987013,
+  "updated_at": 1798514479.4861422,
   "mode": "PAPER ONLY",
   "strategy": "HYBRID SNIPER",
   "strategy_models": [
@@ -32,28 +32,28 @@
     "safety_evidence_max_age_seconds": 300
   },
   "data_freshness": {
-    "market_last_success_at": 1798491274.8507004,
-    "last_scan_at": 1798491274.97146,
-    "dashboard_generated_at": 1798491279.987013,
+    "market_last_success_at": 1798514470.458287,
+    "last_scan_at": 1798514470.579041,
+    "dashboard_generated_at": 1798514479.4861422,
     "provider_status": {
       "provider": "Solana RPC + RugCheck + Jupiter read-only quote",
       "status": "healthy",
-      "checks": 24,
-      "success": 24,
+      "checks": 22,
+      "success": 22,
       "failed": 0,
-      "last_attempt_at": 1798491265.4476442,
-      "last_success_at": 1798491265.4476442,
+      "last_attempt_at": 1798514470.579041,
+      "last_success_at": 1798514470.579041,
       "last_error": "",
       "last_failed_stage": "",
-      "rpc_success": 72,
+      "rpc_success": 66,
       "rpc_failed": 0,
-      "rugcheck_success": 24,
+      "rugcheck_success": 22,
       "rugcheck_failed": 0,
-      "jupiter_success": 24,
+      "jupiter_success": 22,
       "jupiter_failed": 0,
       "rpc_endpoint": "https://mainnet.helius-rpc.com/?api-key=[REDACTED]",
       "rpc_endpoints_configured": 3,
-      "rpc_requests": 72,
+      "rpc_requests": 66,
       "rpc_fallbacks": 0,
       "rpc_cooldowns": 0,
       "rpc_last_http_status": 200,
@@ -68,7 +68,7 @@
       "failed": 0,
       "last_error": ""
     },
-    "market_age_seconds": 5
+    "market_age_seconds": 9
   },
   "scanner": {
     "metrics": {
@@ -102,8 +102,8 @@
       "request_count": 8,
       "successful_requests": 8,
       "failed_requests": 0,
-      "last_success_at": 1798491274.8507004,
-      "scan_last_success_at": 1798491274.8507004,
+      "last_success_at": 1798514470.458287,
+      "scan_last_success_at": 1798514470.458287,
       "last_error": "",
       "terms_searched": 8,
       "pairs_returned": 80,
@@ -111,22 +111,22 @@
       "safety_provider": {
         "provider": "Solana RPC + RugCheck + Jupiter read-only quote",
         "status": "healthy",
-        "checks": 24,
-        "success": 24,
+        "checks": 22,
+        "success": 22,
         "failed": 0,
-        "last_attempt_at": 1798491265.4476442,
-        "last_success_at": 1798491265.4476442,
+        "last_attempt_at": 1798514470.579041,
+        "last_success_at": 1798514470.579041,
         "last_error": "",
         "last_failed_stage": "",
-        "rpc_success": 72,
+        "rpc_success": 66,
         "rpc_failed": 0,
-        "rugcheck_success": 24,
+        "rugcheck_success": 22,
         "rugcheck_failed": 0,
-        "jupiter_success": 24,
+        "jupiter_success": 22,
         "jupiter_failed": 0,
         "rpc_endpoint": "https://mainnet.helius-rpc.com/?api-key=[REDACTED]",
         "rpc_endpoints_configured": 3,
-        "rpc_requests": 72,
+        "rpc_requests": 66,
         "rpc_fallbacks": 0,
         "rpc_cooldowns": 0,
         "rpc_last_http_status": 200,
@@ -136,7 +136,7 @@
         "jupiter_auth": "public_lite_api"
       },
       "execution_impact_source": "Jupiter read-only sell quote",
-      "last_scan_at": 1798491274.97146,
+      "last_scan_at": 1798514470.579041,
       "cycle": 24
     }
   }
